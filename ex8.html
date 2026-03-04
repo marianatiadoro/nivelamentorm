@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercício 8</title>
+</head>
+<body>
+<h4>8. Verifique se um número é primo.</h4>
+  <script>
+    let primo = Number(prompt("Digite um número:"));
+let ehPrimo = true;
+
+if (primo <= 1) {
+  ehPrimo = false;
+}
+
+for (let i = 2; i < primo; i++) {
+  if (primo % i === 0) {
+    ehPrimo = false;
+    break;
+  }
+}
+
+if (ehPrimo) {
+  console.log("É primo");
+} else {
+  console.log("Não é primo");
+}
+  </script>
+
+</body>
+</html>

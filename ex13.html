@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercício 13</title>
+</head>
+<body>
+<h4>13. Ordene array de objetos por idade.</h4>
+  <script>
+    let pessoas = [
+    { nome: "Ana", idade: 25 },
+    { nome: "Carlos", idade: 18 },
+    { nome: "Bruna", idade: 30 }
+    ];
+
+    pessoas.sort(function(a, b) {
+    return a.idade - b.idade;
+    });
+
+    console.log(pessoas);
+  </script>
+
+</body>
+</html>

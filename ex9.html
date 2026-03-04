@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercício 9</title>
+</head>
+<body>
+<h4>9. Converta temperatura (C↔F).</h4>
+  <script>
+    let tipo = prompt("Digite C para Celsius ou F para Fahrenheit:");
+
+    if (tipo === "C") {
+  let c = Number(prompt("Digite a temperatura em Celsius:"));
+  let f = (c * 9/5) + 32;
+  console.log("Fahrenheit:", f);
+} else {
+    let f = Number(prompt("Digite a temperatura em F:"));
+    let c = (f - 32) * 5/9;
+    console.log("Celsius:", c);
+    }   
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercício 12</title>
+</head>
+<body>
+<h4>12. Remova duplicados de um array.</h4>
+  <script>
+    let quantidade = parseInt(prompt("Quantos itens deseja adicionar?"));
+let array = [];
+
+for (let i = 0; i < quantidade; i++) {
+    let valor = parseFloat(prompt(`Digite o valor ${i + 1}:`));
+    array.push(valor);
+}
+
+    let semDuplicados = [...new Set(array)];
+
+    console.log(semDuplicados);
+  </script>
+
+</body>
+</html>

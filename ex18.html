@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contador</title>
+</head>
+<body>
+    <h4>18. Crie contador com botões + - zerar.</h4>
+  <h2 id="contador">0</h2>
+
+  <button onclick="mais()">+</button>
+  <button onclick="menos()">-</button>
+  <button onclick="zerar()">Zerar</button>
+
+  <script>
+    let valor = 0;
+
+    function atualizar() {
+      document.getElementById("contador").textContent = valor;
+    }
+
+    function mais() {
+      valor++;
+      atualizar();
+    }
+
+    function menos() {
+      valor--;
+      atualizar();
+    }
+
+    function zerar() {
+      valor = 0;
+      atualizar();
+    }
+  </script>
+
+</body>
+</html>

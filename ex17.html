@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercício 17</title>
+</head>
+<body>
+    <h4>17. Atualize texto dinamicamente via input (DOM).</h4>
+    <input type="text" id="campo">
+    <p id="texto"></p>
+  <script>
+    let campo = document.getElementById("campo");
+    let texto = document.getElementById("texto");
+
+    campo.addEventListener("input", function() {
+    texto.textContent = campo.value;
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercício 11</title>
+</head>
+<body>
+<h4>11. Retorne maior, menor e média de um array.</h4>
+  <script>
+    let quantidade = parseInt(prompt("Quantos números deseja adicionar?"));
+let lista = [];
+
+for (let i = 0; i < quantidade; i++) {
+    let valor = parseFloat(prompt(`Digite o valor ${i + 1}:`));
+    lista.push(valor);
+}
+
+let maior = Math.max(...lista);
+let menor = Math.min(...lista);
+let soma = 0;
+
+for (let i = 0; i < lista.length; i++) {
+    soma += lista[i]; 
+}
+
+let media = soma / lista.length;
+
+console.log("Maior:", maior);
+console.log("Menor:", menor);
+console.log("Média:", media);
+  </script>
+
+</body>
+</html>

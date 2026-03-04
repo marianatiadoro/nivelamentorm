@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercício 14</title>
+</head>
+<body>
+<h4>14. Aplique 10% de desconto em array de preços.</h4>
+  <script>
+    let quantidade = parseInt(prompt("Quantos produtos/preços deseja adicionar?"));
+let precos = [];
+
+for (let i = 0; i < quantidade; i++) {
+    let valor = parseFloat(prompt(`Digite o valor ${i + 1}:`));
+    precos.push(valor);
+}
+
+    let comDesconto = precos.map(function(preco) {
+    return preco * 0.9;
+    });
+
+    console.log(comDesconto);
+  </script>
+
+</body>
+</html>
